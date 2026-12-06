@@ -1,0 +1,4 @@
+numpy
+Pillow
+mlx-whisper    # Apple Silicon; transcription in gba_ingest.py and gba_qa.py
+# Also needed: ffmpeg/ffprobe on PATH; Adobe After Effects for gba_gfx.py; Premiere Pro (optional) to open the XML

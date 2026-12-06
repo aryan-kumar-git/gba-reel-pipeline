@@ -1,0 +1,52 @@
+{
+  "_status": "Brand config. Change any value and re-render to re-skin every template. Fonts must be installed locally (all are free Google Fonts).",
+  "_palette_sources": {
+    "base": "colorhunt #222831 #31363F #76ABAE #EEEEEE",
+    "accent": "colorhunt #FF6500 #1E3E62 #0B192C #000000",
+    "verdict": "colorhunt #0079FF #00DFA2 #F6FA70 #FF0060"
+  },
+  "colors": {
+    "plate": "#222831",
+    "plate2": "#31363F",
+    "text": "#EEEEEE",
+    "muted": "#76ABAE",
+    "accent": "#FF6500",
+    "positive": "#00DFA2",
+    "negative": "#FF0060",
+    "info": "#0079FF"
+  },
+  "fonts": {
+    "display": {
+      "family": "Anton",
+      "postscript": "Anton-Regular"
+    },
+    "label": {
+      "family": "Barlow Condensed",
+      "postscript": "BarlowCondensed-SemiBold"
+    },
+    "label_heavy": {
+      "family": "Barlow Condensed",
+      "postscript": "BarlowCondensed-Black"
+    },
+    "caption": {
+      "family": "Montserrat",
+      "postscript": "Montserrat-ExtraBold"
+    }
+  },
+  "frame": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30
+  },
+  "safe_zone": {
+    "top": 230,
+    "bottom": 450,
+    "left": 60,
+    "right": 150
+  },
+  "loudness": {
+    "integrated_lufs": -14,
+    "true_peak_db": -1
+  },
+  "handle": "@gear.badal.aryan"
+}

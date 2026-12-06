@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# footage, renders and per-shoot outputs never go in the repo
+*.mov
+*.MOV
+*.mp4
+*.wav
+*.aep
+GBA_Edit/
+sfx/
